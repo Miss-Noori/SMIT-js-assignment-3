@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column justify-content-center align-items-center vh-100">
+
+<div id="homeScreen" class="text-center p-5 shadow-lg bg-light rounded">
+    <h1>Seasonal Weather Explorer</h1>
+    <p>Select a season to start.</p>
+    <button class="btn btn-primary btn-lg" onclick="askSeason()">Start</button>
+</div>
+
+<div id="Spring" class="card hidden">
+    <img src="./assets/spring-1.webp" alt="Spring">
+    <div class="card-content">
+        <p class="emoji">🌸🌷</p>
+        <h2>Happy Spring!!</h2>
+        <p class="temp">20°C</p>
+        <p class="description">Flowers bloom and the weather is pleasant.</p>
+        <button class="btn btn-outline-primary" onclick="askSeason()">Select Season</button>
+    </div>
+</div>
+
+<div id="Summer" class="card hidden">
+    <img src="./assets/summer-1.webp" alt="Summer">
+    <div class="card-content">
+        <p class="emoji">☀️🏖️</p>
+        <h2>Happy Summer!!</h2>
+        <p class="temp">35°C</p>
+        <p class="description">Bright sunshine for long vacations.</p>
+        <button class="btn btn-outline-primary" onclick="askSeason()">Select Season</button>
+    </div>
+</div>
+
+<div id="Autumn" class="card hidden">
+    <img src="./assets/autumn-1.webp" alt="Autumn">
+    <div class="card-content">
+        <p class="emoji">🍁🍂</p>
+        <h2>Happy Autumn!!</h2>
+        <p class="temp">15°C</p>
+        <p class="description">Falling leaves and peaceful cool breezes.</p>
+        <button class="btn btn-outline-primary" onclick="askSeason()">Select Season</button>
+    </div>
+</div>
+
+<div id="Winter" class="card hidden">
+    <img src="./assets/winter-2.jpg" alt="Winter">
+    <div class="card-content">
+        <p class="emoji">❄️⛄</p>
+        <h2>Happy Winter!!</h2>
+        <p class="temp">5°C</p>
+        <p class="description">Cold weather and cozy nights.</p>
+        <button class="btn btn-outline-primary" onclick="askSeason()">Select Season</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
